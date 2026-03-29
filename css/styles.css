@@ -1,0 +1,79 @@
+.gold-gradient {
+            background: linear-gradient(135deg, #B89146 0%, #D4AF37 50%, #967332 100%);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #B89146 0%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-header {
+            background: rgba(10, 17, 40, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 0.1px; }
+        ::-webkit-scrollbar-track { background: #0A1128; }
+        ::-webkit-scrollbar-thumb { background: #B89146; border-radius: 4px; }
+
+/* Novo estilo para o menu com fundo sólido */
+#navbar {
+    background-color: #0A1128; /* Fundo sólido azul escuro */
+    color: #ffffff; /* Texto branco */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Sombra para destaque */
+    z-index: 100;
+    padding: 0.1rem 0; /* Altura mínima para o cabeçalho */
+}
+
+#navbar.scrolled {
+    padding: 0.1rem 0; /* Altura mínima ao rolar */
+}
+
+/* Estilo para o menu desktop */
+#desktop-menu a {
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: color 0.3s ease;
+}
+
+#desktop-menu a:hover {
+    color: #D4AF37; /* Dourado ao passar o mouse */
+}
+
+/* Estilo para o menu mobile */
+#mobile-menu {
+    background-color: #0A1128; /* Fundo sólido azul escuro */
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem 0;
+    display: none;
+}
+
+#mobile-menu a {
+    color: #ffffff;
+    font-size: 0.5rem;
+    font-family: 'Playfair Display', serif;
+    margin: 0.5rem 0;
+    transition: color 0.3s ease;
+}
+
+#mobile-menu a:hover {
+    color: #D4AF37; /* Dourado ao passar o mouse */
+}
+
+/* Mostrar menu mobile ao abrir */
+#mobile-menu.active {
+    display: flex;
+}
+

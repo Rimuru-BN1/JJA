@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-ao" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JJA & Associados | Advocacia de Alto Padrão</title>
+    <meta name="description" content="Escritório de advocacia especializado em Direito Civil, Criminal e Laboral. Excelência jurídica e confiança.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Playfair Display para Títulos e Inter para corpo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-ice text-slate-900 font-sans overflow-x-hidden">
+
+    <!-- HEADER -->
+    <header id="navbar" class="fixed w-full z-50 bg-midnight text-white shadow-md">
+        <div class="container mx-auto px-6 flex justify-between items-center py-4">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3">
+                <img src="arquivos/Logo VPrancheta 7.svg" alt="Logotipo da JJA & Associados" class="h-12">
+                <div class="flex flex-col">
+                    <span class="font-serif font-bold tracking-tighter text-xl leading-none">JJA & ASSOCIADOS</span>
+                    <span class="text-gold text-[10px] tracking-[0.3em] uppercase">Escritório de Advocacia</span>
+                </div>
+            </a>
+
+            <!-- Hamburger Menu -->
+            <div class="lg:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
+
+            <!-- Desktop Menu -->
+            <nav id="desktop-menu" class="hidden lg:flex items-center space-x-8">
+                <a href="#home" class="hover:text-gold transition text-sm uppercase tracking-widest font-semibold">Início</a>
+                <a href="#servicos" class="hover:text-gold transition text-sm uppercase tracking-widest font-semibold">Áreas</a>
+                <a href="#sobre" class="hover:text-gold transition text-sm uppercase tracking-widest font-semibold">O Escritório</a>
+                <a href="#contato" class="bg-gold hover:bg-gold-dark text-midnight px-6 py-2 rounded-sm text-sm uppercase tracking-widest font-bold transition">Consultoria</a>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden fixed top-0 right-0 w-56 h-full bg-gradient-to-b from-midnight to-gray-800 text-white z-[60] flex flex-col items-center justify-center space-y-4 rounded-l-lg shadow-2xl">
+            <a href="#home" class="text-lg font-serif hover:text-gold transition border border-gold rounded-md px-4 py-2">Início</a>
+            <a href="#servicos" class="text-lg font-serif hover:text-gold transition border border-gold rounded-md px-4 py-2">Áreas de Atuação</a>
+            <a href="#sobre" class="text-lg font-serif hover:text-gold transition border border-gold rounded-md px-4 py-2">O Escritório</a>
+            <a href="#contato" class="text-lg font-serif text-gold hover:underline border border-gold rounded-md px-4 py-2">Contato</a>
+            <button id="close-menu" class="absolute top-4 right-4 text-gold hover:scale-110 transition">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="menu-overlay" class="hidden fixed inset-0 bg-black/50 z-[50]"></div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-midnight">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80" class="w-full h-full object-cover" alt="Background">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-midnight via-midnight/80 to-transparent"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl reveal">
+                <span class="text-gold uppercase tracking-[0.5em] text-sm font-bold mb-4 block">Excelência em Defesa Jurídica</span>
+                <h1 class="text-5xl md:text-7xl font-serif text-white mb-8 leading-tight">
+                    Justiça de <span class="italic text-gold">Alto Padrão</span> para Causas Complexas.
+                </h1>
+                <p class="text-slate-300 text-lg md:text-xl mb-10 leading-relaxed font-light border-l-2 border-gold/30 pl-6">
+                    Soluções estratégicas personalizadas para proteger seu patrimônio e garantir seus direitos com a máxima discrição e rigor técnico.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contato" class="gold-gradient text-midnight px-10 py-5 rounded-sm font-bold uppercase tracking-widest hover:scale-105 transition-all shadow-2xl flex items-center justify-center gap-2">
+                        Falar com Especialista <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#servicos" class="border border-gold/50 text-gold px-10 py-5 rounded-sm font-bold uppercase tracking-widest hover:bg-gold/10 transition flex items-center justify-center">
+                        Nossas Áreas
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="text-gold w-8 h-8"></i>
+        </div>
+    </section>
+
+    <!-- ÁREAS DE ATUAÇÃO (SERVIÇOS) -->
+    <section id="servicos" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 reveal">
+                <div class="max-w-2xl">
+                    <h2 class="text-gold font-bold uppercase tracking-widest text-sm mb-2">Especialidades</h2>
+                    <h3 class="text-4xl md:text-5xl font-serif text-midnight">Áreas de Atuação Estratégica</h3>
+                </div>
+                <div class="h-[1px] flex-grow bg-slate-200 mb-4 hidden md:block"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-slate-200 border border-slate-200">
+                <!-- Card 1 -->
+                <div class="bg-white p-10 hover:bg-midnight group transition-all duration-500 reveal">
+                    <i data-lucide="scale" class="w-12 h-12 text-gold mb-8 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-2xl font-serif text-midnight group-hover:text-white mb-4">Direito Civil</h4>
+                    <p class="text-slate-500 group-hover:text-slate-400 mb-6 leading-relaxed">Gestão de contratos complexos, responsabilidade civil e contencioso de alto valor.</p>
+                    <a href="#" class="text-gold font-bold text-xs uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform">Saiba Mais <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-10 hover:bg-midnight group transition-all duration-500 reveal" style="transition-delay: 100ms;">
+                    <i data-lucide="shield-check" class="w-12 h-12 text-gold mb-8 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-2xl font-serif text-midnight group-hover:text-white mb-4">Criminal</h4>
+                    <p class="text-slate-500 group-hover:text-slate-400 mb-6 leading-relaxed">Defesa especializada em crimes corporativos, econômicos e consultoria preventiva.</p>
+                    <a href="#" class="text-gold font-bold text-xs uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform">Saiba Mais <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-10 hover:bg-midnight group transition-all duration-500 reveal" style="transition-delay: 200ms;">
+                    <i data-lucide="briefcase" class="w-12 h-12 text-gold mb-8 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-2xl font-serif text-midnight group-hover:text-white mb-4">Laboral</h4>
+                    <p class="text-slate-500 group-hover:text-slate-400 mb-6 leading-relaxed">Assessoria trabalhista estratégica para empresas e cargos de alta gestão.</p>
+                    <a href="#" class="text-gold font-bold text-xs uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform">Saiba Mais <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-10 hover:bg-midnight group transition-all duration-500 reveal" style="transition-delay: 300ms;">
+                    <i data-lucide="users" class="w-12 h-12 text-gold mb-8 group-hover:scale-110 transition-transform"></i>
+                    <h4 class="text-2xl font-serif text-midnight group-hover:text-white mb-4">Sucessões</h4>
+                    <p class="text-slate-500 group-hover:text-slate-400 mb-6 leading-relaxed">Planejamento sucessório, holdings familiares e inventários judiciais.</p>
+                    <a href="#" class="text-gold font-bold text-xs uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform">Saiba Mais <i data-lucide="plus" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE / DIFERENCIAIS -->
+    <section id="sobre" class="py-24 bg-ice overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 relative reveal">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 border-t-2 border-l-2 border-gold/30"></div>
+                    <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&q=80" alt="Escritório" class="relative z-10 shadow-2xl grayscale hover:grayscale-0 transition-all duration-1000">
+                    <div class="absolute -bottom-6 -right-6 bg-gold p-8 z-20 shadow-xl hidden md:block">
+                        <span class="text-midnight font-serif text-4xl font-bold block">15+</span>
+                        <span class="text-midnight uppercase text-xs font-bold tracking-widest">Anos de História</span>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-midnight text-4xl md:text-5xl font-serif mb-8 leading-tight italic">Excelência Jurídica como <span class="text-gold-gradient not-italic font-bold">Padrão Inegociável</span>.</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed text-lg italic font-light">
+                        "Nossa missão é transformar complexidade em segurança jurídica, oferecendo um porto seguro para as decisões mais críticas de nossos clientes."
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="flex gap-4">
+                            <div class="text-gold"><i data-lucide="award" class="w-8 h-8"></i></div>
+                            <div>
+                                <h5 class="font-bold text-midnight uppercase tracking-wide text-sm">Notório Saber</h5>
+                                <p class="text-slate-500 text-sm">Corpo jurídico formado por mestres e doutores.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="text-gold"><i data-lucide="lock" class="w-8 h-8"></i></div>
+                            <div>
+                                <h5 class="font-bold text-midnight uppercase tracking-wide text-sm">Sigilo Absoluto</h5>
+                                <p class="text-slate-500 text-sm">Protocolos rigorosos de segurança de dados.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 p-8 border border-slate-200 bg-white/50">
+                        <p class="text-slate-500 text-sm italic">"Referência em compliance e gestão de crises no cenário nacional." - Valor Econômico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-24 bg-midnight relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Info de Contato -->
+                <div class="w-full lg:w-1/3 text-white reveal">
+                    <h2 class="text-4xl font-serif mb-8 text-gold">Agende uma Consulta</h2>
+                    <p class="text-slate-400 mb-10 leading-relaxed">
+                        Preencha o formulário ou entre em contato diretamente. Nossa equipe retornará em até 2 horas comerciais.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 group cursor-pointer">
+                            <div class="w-12 h-12 border border-gold/30 rounded-full flex items-center justify-center group-hover:bg-gold transition">
+                                <i data-lucide="mail" class="w-5 h-5 text-gold group-hover:text-midnight"></i>
+                            </div>
+                            <span class="text-slate-300">JuliaoalbinoAdvogado@gmail.com</span>
+                        </div>
+                        <div class="flex items-center gap-4 group cursor-pointer">
+                            <div class="w-12 h-12 border border-gold/30 rounded-full flex items-center justify-center group-hover:bg-gold transition">
+                                <i data-lucide="phone" class="w-5 h-5 text-gold group-hover:text-midnight"></i>
+                            </div>
+                            <span class="text-slate-300">(+244)  941 785 976</span>
+                        </div>
+                        <div class="flex items-center gap-4 group cursor-pointer">
+                            <div class="w-12 h-12 border border-gold/30 rounded-full flex items-center justify-center group-hover:bg-gold transition">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-gold group-hover:text-midnight"></i>
+                            </div>
+                            <span class="text-slate-300">Centralidade do Kilamba, Município do Kilamba</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário -->
+                <div class="w-full lg:w-2/3 reveal" style="transition-delay: 200ms;">
+                    <form id="contactForm" class="grid grid-cols-1 md:grid-cols-2 gap-6 p-10 bg-white/5 backdrop-blur-md border border-white/10 rounded-sm">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-gold text-xs uppercase tracking-widest font-bold">Nome Completo</label>
+                            <input type="text" required class="bg-transparent border-b border-white/20 py-3 text-white outline-none focus:border-gold transition" placeholder="Ex: João Silva">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-gold text-xs uppercase tracking-widest font-bold">E-mail Corporativo</label>
+                            <input type="email" required class="bg-transparent border-b border-white/20 py-3 text-white outline-none focus:border-gold transition" placeholder="email@empresa.com">
+                        </div>
+                        <div class="flex flex-col gap-2 md:col-span-2">
+                            <label class="text-gold text-xs uppercase tracking-widest font-bold">Assunto</label>
+                            <select class="bg-midnight border-b border-white/20 py-3 text-white outline-none focus:border-gold transition">
+                                <option>Direito Civil</option>
+                                <option>Criminal</option>
+                                <option>Trabalhista</option>
+                                <option>Outros</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col gap-2 md:col-span-2">
+                            <label class="text-gold text-xs uppercase tracking-widest font-bold">Mensagem</label>
+                            <textarea rows="4" required class="bg-transparent border border-white/20 p-4 text-white outline-none focus:border-gold transition" placeholder="Como podemos ajudar?"></textarea>
+                        </div>
+                        <div class="md:col-span-2">
+                            <button type="submit" class="w-full gold-gradient py-4 text-midnight font-bold uppercase tracking-widest hover:brightness-110 transition">
+                                Enviar Solicitação
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-midnight pt-20 pb-10 border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="border border-gold p-1">
+                            <div class="bg-gold text-midnight font-serif font-bold p-1 text-sm">JJA</div>
+                        </div>
+                        <span class="text-white font-serif font-bold text-xl uppercase tracking-tighter">JJA & Associados</span>
+                    </div>
+                    <p class="text-slate-500 max-w-sm mb-6">Inovação e tradição em serviços jurídicos de alta complexidade. Protegendo seu futuro através da excelência no presente.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-500 hover:text-gold transition"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-gold transition"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-gold transition"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="text-white font-bold uppercase tracking-widest text-sm mb-6">Menu</h5>
+                    <ul class="space-y-4 text-slate-500 text-sm">
+                        <li><a href="#" class="hover:text-gold transition">Início</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Áreas de Atuação</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Sobre o Escritório</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Carreiras</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-white font-bold uppercase tracking-widest text-sm mb-6">Legal</h5>
+                    <ul class="space-y-4 text-slate-500 text-sm">
+                        <li><a href="#" class="hover:text-gold transition">Privacidade</a></li>
+                        <li><a href="#" class="hover:text-gold transition">LGPD</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Termos de Uso</a></li>
+                        <li><a href="#" class="hover:text-gold transition">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-white/5 gap-4">
+                <p class="text-slate-600 text-[10px] uppercase tracking-widest text-center md:text-left">
+                    © 2026 JJA & Associados. Todos os direitos reservados. Ceci. Prof. N.04556 OAA.
+                </p>
+                <p class="text-slate-600 text-[10px] uppercase tracking-widest">
+                    Desenvolvido com Rigor Técnico.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="https://wa.me/941785976?text=Ol%C3%A1%2C+gostaria+de+falar+com+voc%C3%AA+sobre+alguma+d%C3%BAvida+ou+consulta+online" target="_blank" class="fixed bottom-8 right-8 z-[70] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center gap-3 group">
+        <span class="font-bold text-sm uppercase">Fale Conosco no WhatsApp</span>
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
